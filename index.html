@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efff">
+  <title>ประวัติส่วนตัว | Peeraphat Pinrat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress"><span id="progressFill"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">PP</span><span>พีพี<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
+      <a class="nav-link active" href="#home">หน้าแรก</a>
+      <a class="nav-link" href="#about">เกี่ยวกับฉัน</a>
+      <a class="nav-link" href="#education">การศึกษา</a>
+      <a class="nav-link" href="#skills">ทักษะ</a>
+      <a class="nav-link" href="#hobbies">งานอดิเรก</a>
+      <a class="nav-link" href="#contact">ติดต่อ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="เปลี่ยนธีม" title="เปลี่ยนธีม">🌙</button>
+      <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนู">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> ยินดีต้อนรับสู่พื้นที่ของผม</span>
+        <h1>สวัสดีครับ ผมชื่อ<br><span class="gradient-text">พีรพัฒน์ ปิ่นรัตน์</span></h1>
+        <p class="hero-subtitle">นักศึกษาสาขาเทคโนโลยีดิจิทัลเพื่อการศึกษา</p>
+        <p class="hero-description">พื้นที่เล็ก ๆ สำหรับแนะนำตัว บอกเล่าเรื่องราว สิ่งที่สนใจ และผลงานของผม</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#about">รู้จักผมมากขึ้น <span>↗</span></a>
+          <button class="secondary-button" id="helloBtn" type="button">ทักทายกัน 👋</button>
+        </div>
+        <div class="hero-tags"><span>🎨 ออกแบบ</span><span>🤖 AI</span><span>💻 เทคโนโลยี</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="photo-card">
+          <div class="photo-top"><span>MY PROFILE</span><span class="online-dot"></span></div>
+          <div class="profile-frame"><img src="images/profile.jpg" alt="รูปโปรไฟล์ของพีพี" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="photo-placeholder">ใส่รูปของคุณ<br><small>images/profile.jpg</small></div></div>
+          <div class="photo-caption"><strong>Peeraphat Pinrat</strong><span>Personal Portfolio</span></div>
+        </div>
+        <div class="floating-chip chip-top">✨ Creative mind</div>
+        <div class="floating-chip chip-bottom">💜 PP's space</div>
+        <span class="deco-star star-one">✦</span><span class="deco-star star-two">✧</span>
+      </div>
+    </section>
+
+    <section class="ad-section section">
+      <div class="section-heading compact-heading"><span class="eyebrow">SPECIAL PROMOTION</span><h2>โฆษณาพิเศษจาก <span class="gradient-text">PP888</span></h2><p>แบนเนอร์ลูกเล่นพิเศษ กดแล้วเปิดรูปที่เตรียมไว้</p></div>
+      <div class="ad-grid">
+        <button class="ad-banner ad-main" type="button" data-open-sas>
+          <span class="ad-tag">PP888 • MEGA JACKPOT</span><span class="ad-title">รวยไม่ไหวแล้ว!</span><span class="ad-subtitle">แจ็กพอตแตก ความปังระดับจักรวาล</span><span class="ad-cta">กดเพื่อเปิดประสบการณ์ <b>↗</b></span><span class="ad-coins">฿　✦　฿</span>
+        </button>
+        <button class="ad-banner ad-sport" type="button" data-open-sas>
+          <span class="ad-tag">PP888 • VIP CLUB</span><span class="ad-title">เศรษฐีหน้าใหม่</span><span class="ad-subtitle">ภาพลับเฉพาะสมาชิกระดับตัวท็อป</span><span class="ad-cta">เข้าสู่ความอลังการ <b>↗</b></span>
+        </button>
+        <button class="ad-banner ad-lucky" type="button" data-open-sas>
+          <span class="ad-tag">PP888 • LUCKY ZONE</span><span class="ad-title">ดวงวันนี้ x999</span><span class="ad-subtitle">เปิดดูแล้วรับความปังไปเต็ม ๆ</span><span class="ad-cta">เปิดเลย <b>↗</b></span>
+        </button>
+      </div>
+      <p class="ad-disclaimer">พื้นที่โฆษณาจำลองเพื่อความบันเทิงในเว็บไซต์ประวัติส่วนตัว</p>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><span class="eyebrow">01 / ABOUT ME</span><h2>เกี่ยวกับ<span class="gradient-text">ฉัน</span></h2><p>ทำความรู้จักตัวตนและเรื่องราวของผม</p></div>
+      <div class="about-grid">
+        <article class="glass-card about-intro"><div class="card-icon">👋</div><h3>ยินดีที่ได้รู้จักครับ</h3><p>สวัสดีครับ ผมชื่อพีรพัฒน์ ปิ่นรัตน์ ชื่อเล่นพีพี ปัจจุบันกำลังศึกษาอยู่ชั้นปีที่ 2 สาขาเทคโนโลยีดิจิทัลเพื่อการศึกษา คณะครุศาสตร์อุตสาหกรรม มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี ผมเป็นคนค่อนข้างเงียบและรักความเป็นส่วนตัว ชอบเรียนรู้สิ่งใหม่ ๆ โดยเฉพาะด้านเทคโนโลยีดิจิทัลและปัญญาประดิษฐ์ ในเวลาว่างชอบเล่นเกม ฟังเพลง และทดลองใช้ AI เพื่อค้นหาแนวทางใหม่ ๆ ในการสร้างสรรค์ผลงาน</p></article>
+        <article class="glass-card details-card"><h3>ข้อมูลส่วนตัว</h3><div class="detail-list">
+          <div><span>ชื่อ–นามสกุล</span><strong>นายพีรพัฒน์ ปิ่นรัตน์</strong></div>
+          <div><span>ชื่อเล่น</span><strong>พีพี</strong></div>
+          <div><span>วันเกิด</span><strong>16 พฤษภาคม 2549</strong></div>
+          <div><span>ภูมิลำเนา</span><strong>จังหวัดพระนครศรีอยุธยา</strong></div>
+          <div><span>ความสนใจ</span><strong>เทคโนโลยีดิจิทัลและ AI</strong></div>
+        </div></article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading"><span class="eyebrow">02 / EDUCATION</span><h2>เส้นทาง<span class="gradient-text">การศึกษา</span></h2><p>การเรียนรู้และประสบการณ์ในแต่ละช่วง</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-dot"></div><div class="glass-card timeline-card"><span class="timeline-date">ปัจจุบัน</span><h3>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</h3><p>คณะครุศาสตร์อุตสาหกรรม</p><strong>สาขาเทคโนโลยีดิจิทัลเพื่อการศึกษา · ชั้นปีที่ 2</strong></div></article>
+        <article class="timeline-item"><div class="timeline-dot"></div><div class="glass-card timeline-card"><span class="timeline-date">ระดับมัธยมศึกษา</span><h3>โรงเรียนธรรมศาสตร์คลองหลวงวิทยาคม</h3><p>สำเร็จการศึกษาระดับมัธยมศึกษา</p></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><span class="eyebrow">03 / MY SKILLS</span><h2>ทักษะและ<span class="gradient-text">ความสามารถ</span></h2><p>เครื่องมือที่ชอบใช้และกำลังพัฒนา</p></div>
+      <div class="skill-grid">
+        <article class="glass-card skill-card"><div class="skill-icon">🎨</div><h3>Canva</h3><p>ออกแบบสื่อและงานกราฟิก</p><div class="skill-meter"><span style="width:82%"></span></div></article>
+        <article class="glass-card skill-card"><div class="skill-icon">🤖</div><h3>AI Tools</h3><p>ทดลองใช้ AI เพื่อสร้างสรรค์งาน</p><div class="skill-meter"><span style="width:78%"></span></div></article>
+        <article class="glass-card skill-card"><div class="skill-icon">📄</div><h3>Microsoft Office</h3><p>Word, Excel และ PowerPoint</p><div class="skill-meter"><span style="width:75%"></span></div></article>
+        <article class="glass-card skill-card"><div class="skill-icon">💻</div><h3>เทคโนโลยีดิจิทัล</h3><p>เรียนรู้เครื่องมือและแพลตฟอร์มใหม่ ๆ</p><div class="skill-meter"><span style="width:72%"></span></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="hobbies">
+      <div class="section-heading"><span class="eyebrow">04 / FREE TIME</span><h2>สิ่งที่ชอบทำใน<span class="gradient-text">เวลาว่าง</span></h2><p>กิจกรรมเล็ก ๆ ที่เติมพลังและแรงบันดาลใจ</p></div>
+      <div class="hobby-grid">
+        <article class="glass-card hobby-card"><span>🎮</span><h3>เล่นเกม</h3><p>สนุกกับเกมหลากหลายแนว</p></article>
+        <article class="glass-card hobby-card"><span>🎧</span><h3>ฟังเพลง</h3><p>เปิดเพลงฟังตามอารมณ์</p></article>
+        <article class="glass-card hobby-card"><span>🧠</span><h3>ทดลองใช้ AI</h3><p>ลองเครื่องมือใหม่และไอเดียใหม่ ๆ</p></article>
+        <article class="glass-card hobby-card"><span>🌐</span><h3>สำรวจเทคโนโลยี</h3><p>เรียนรู้สิ่งใหม่บนโลกดิจิทัล</p></article>
+      </div>
+      <div class="fortune-box glass-card"><div><span class="eyebrow">PP RANDOM MESSAGE</span><h3>สุ่มข้อความประจำวัน</h3><p id="fortuneText">กดปุ่มเพื่อดูข้อความจากจักรวาล ✨</p></div><button class="primary-button" id="fortuneBtn" type="button">สุ่มเลย 🎲</button></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><span class="eyebrow">05 / CONTACT</span><h2>ช่องทาง<span class="gradient-text">ติดต่อ</span></h2><p>ขอบคุณที่เข้ามาเยี่ยมชมเว็บไซต์ของผม</p></div>
+      <div class="glass-card contact-card"><div class="contact-icon">✉️</div><div><h3>Peeraphat Pinrat</h3><p>อีเมล: peeraphatpinrat@gmail.com</p><p>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</p></div><a class="primary-button" href="mailto:peeraphatpinrat@gmail.com">ส่งอีเมล ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">PP</span><span>พีพี<span class="brand-dot">.</span></span></a><p>© 2026 Peeraphat Pinrat · สร้างด้วยความตั้งใจ 💜</p><span id="progressNote">กำลังสำรวจประวัติ 3%</span></footer>
+
+  <button class="back-to-top" id="topBtn" type="button" aria-label="กลับขึ้นด้านบน">↑</button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <div class="modal-backdrop" id="sasModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="รูปภาพ PP888">
+      <button class="modal-close" id="modalClose" type="button" aria-label="ปิด">×</button>
+      <div class="modal-heading"><span>PP888 • EXCLUSIVE</span><strong>ยินดีต้อนรับสู่โซนความปัง!</strong></div>
+      <img id="sasImage" src="images/sas.jpg" alt="รูปภาพที่ผู้ใช้เลือก" onerror="this.style.display='none';document.getElementById('sasMissing').hidden=false">
+      <div class="missing-image" id="sasMissing" hidden>ยังไม่พบรูปภาพ<br><small>ตรวจสอบว่าไฟล์ชื่อ sas.jpg อยู่ในโฟลเดอร์ images</small></div>
+      <p class="modal-caption">ขอบคุณที่แวะเข้ามาชมลูกเล่นบนเว็บไซต์ครับ ✨</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
